@@ -34,6 +34,7 @@ Target variable: Diabetes status.
 
 #### Project Structure
 
+```text
 diabetes-risk-prediction/
 │
 ├── data/
@@ -52,6 +53,7 @@ diabetes-risk-prediction/
 │
 ├── .gitignore
 └── README.md
+```
 
 #### Methodology
 
